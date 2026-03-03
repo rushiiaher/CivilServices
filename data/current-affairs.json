@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "SC Upholds Electoral Bonds Verdict",
+        "summary": "The Supreme Court has upheld its earlier verdict on Electoral Bonds, ruling that anonymity in political funding violates the right to information.",
+        "content": "<p>The Supreme Court of India has delivered a landmark judgment on the Electoral Bonds scheme. The court ruled that the scheme violated citizens' right to information under Article 19(1)(a) of the Constitution.</p><p>The judgment has significant implications for political funding transparency in India and sets a precedent for future electoral reforms.</p><h3>Key Points</h3><ul><li>Electoral Bonds scheme declared unconstitutional</li><li>Right to information about political funding upheld</li><li>Banks directed to stop issuing Electoral Bonds</li><li>SBI ordered to submit details to Election Commission</li></ul>",
+        "category": "Polity",
+        "importance": "High",
+        "publishDate": "2025-09-20",
+        "examRelevance": "All",
+        "tags": "electoral bonds, supreme court, polity, fundamental rights",
+        "isPublished": true
+    },
+    {
+        "id": 2,
+        "title": "India's GDP Growth Rate Q2 2025",
+        "summary": "India's GDP grew at 7.2% in the second quarter of 2025, making it the fastest growing major economy globally.",
+        "content": "<p>India's GDP growth rate for Q2 2025 stands at an impressive 7.2%, maintaining its position as the fastest-growing major economy in the world. This growth is driven by strong domestic consumption, robust services sector, and increased government capital expenditure.</p><h3>Key Sectors</h3><ul><li>Services sector: 8.1% growth</li><li>Manufacturing: 6.5% growth</li><li>Agriculture: 3.2% growth</li><li>Infrastructure: 9.3% growth</li></ul>",
+        "category": "Economy",
+        "importance": "High",
+        "publishDate": "2025-09-18",
+        "examRelevance": "All",
+        "tags": "GDP, economy, growth rate, India economic data",
+        "isPublished": true
+    },
+    {
+        "id": 3,
+        "title": "India-Japan Climate Partnership",
+        "summary": "India and Japan have signed a new climate partnership agreement to collaborate on clean energy and sustainable development goals.",
+        "content": "<p>India and Japan have announced a comprehensive Climate Partnership aimed at accelerating the transition to clean energy. The partnership includes technology transfer, joint research, and financial cooperation for renewable energy projects.</p>",
+        "category": "International",
+        "importance": "Medium",
+        "publishDate": "2025-09-15",
+        "examRelevance": "UPSC",
+        "tags": "India-Japan, climate change, bilateral relations, clean energy",
+        "isPublished": true
+    }
+]

@@ -1,0 +1,54 @@
+[
+    {
+        "id": 1,
+        "name": "Aditya Srivastava",
+        "rank": "AIR 1",
+        "exam": "UPSC",
+        "year": "2024",
+        "image": "/images/aditya srivast.avif",
+        "summary": "My strategy focused on consistent answer writing and in-depth analysis of previous year questions.",
+        "fullStrategy": "<p>Aditya Srivastava topped the UPSC Civil Services Examination 2024 with All India Rank 1. He attributes his success to consistent answer writing practice and thorough analysis of previous year questions.</p><h3>Preparation Strategy</h3><ul><li>Daily answer writing — at least 5 answers per day for Mains preparation</li><li>Thorough analysis of last 10 years of previous year questions</li><li>Limited resources but deep understanding of each topic</li><li>Regular mock tests with honest self-evaluation</li></ul><h3>Optional Subject</h3><p>He chose a strategic optional subject and dedicated significant time to mastering it completely.</p>",
+        "optionalSubject": "Sociology",
+        "attempts": 2,
+        "quote": "Hard work beats talent when talent doesn't work hard. Consistency is more important than intensity."
+    },
+    {
+        "id": 2,
+        "name": "Animesh Pradhan",
+        "rank": "AIR 2",
+        "exam": "UPSC",
+        "year": "2024",
+        "image": "/images/animesh.webp",
+        "summary": "I kept my resources limited and revised them multiple times. Consistency is the key.",
+        "fullStrategy": "<p>Animesh Pradhan secured All India Rank 2 in UPSC CSE 2024. His strategy was simple yet powerful — limited resources, maximum revisions.</p><h3>Key Principles</h3><ul><li>Selected 2-3 standard books per subject and revised them 5+ times</li><li>Avoided information overload from too many sources</li><li>Maintained daily current affairs notes</li><li>Practiced answer writing regularly</li></ul>",
+        "optionalSubject": "Public Administration",
+        "attempts": 1,
+        "quote": "Don't fear failure, fear being in the same place as last year. Keep moving forward."
+    },
+    {
+        "id": 3,
+        "name": "Shreya Shree",
+        "rank": "Rank 1",
+        "exam": "BPSC",
+        "year": "2024",
+        "image": "/images/t3.jpg",
+        "summary": "Preparing for BPSC requires a balanced approach between state-specific knowledge and General Studies.",
+        "fullStrategy": "<p>Shreya Shree topped the BPSC examination 2024. She emphasizes the importance of understanding Bihar-specific topics alongside standard General Studies preparation.</p><h3>BPSC-Specific Approach</h3><ul><li>Deep study of Bihar history, geography, and culture</li><li>Focus on state government schemes and policies</li><li>Strong foundation in GS subjects</li><li>Regular practice of BPSC-pattern questions</li></ul>",
+        "optionalSubject": "History",
+        "attempts": 1,
+        "quote": "Success in BPSC requires dedication to both national and state-specific knowledge."
+    },
+    {
+        "id": 4,
+        "name": "Pramod Chougule",
+        "rank": "Rank 1",
+        "exam": "MPSC",
+        "year": "2023",
+        "image": "/images/pramod.avif",
+        "summary": "For MPSC, one needs to be very precise with the syllabus. I made my own notes.",
+        "fullStrategy": "<p>Pramod Chougule achieved top rank in MPSC 2023. He highlights the importance of self-made notes and precise syllabus coverage for MPSC success.</p><h3>Maharashtra-Specific Strategy</h3><ul><li>Extensive study of Maharashtra history and geography</li><li>Self-made notes in Marathi for state-specific topics</li><li>Focus on Maharashtra government schemes</li><li>Regular practice with MPSC pattern mock tests</li></ul>",
+        "optionalSubject": "Marathi Literature",
+        "attempts": 2,
+        "quote": "Precision in syllabus coverage and self-made notes are the keys to MPSC success."
+    }
+]

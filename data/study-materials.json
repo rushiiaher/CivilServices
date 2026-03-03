@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "title": "UPSC Prelims GS Paper I Notes",
+        "description": "Comprehensive notes covering the complete UPSC Prelims GS Paper I syllabus including History, Geography, Polity, Economy, and General Science",
+        "exam": "UPSC",
+        "subject": "General Studies",
+        "chapter": "Complete GS Paper I",
+        "type": "PDF",
+        "pdfUrl": "",
+        "fileSize": "5.2 MB",
+        "uploadDate": "2025-01-10",
+        "tags": "upsc, prelims, gs paper 1, complete notes",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 2,
+        "title": "Indian History - Modern India Notes",
+        "description": "Detailed notes on Modern Indian History from 1757 to 1947, covering British colonialism, freedom movement, and post-independence period",
+        "exam": "UPSC",
+        "subject": "History",
+        "chapter": "Modern India",
+        "type": "PDF",
+        "pdfUrl": "",
+        "fileSize": "3.8 MB",
+        "uploadDate": "2025-01-15",
+        "tags": "history, modern india, freedom struggle, upsc",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 3,
+        "title": "Indian Geography - Physical Geography",
+        "description": "Complete physical geography of India covering mountains, rivers, climate, soil types, and natural vegetation",
+        "exam": "UPSC",
+        "subject": "Geography",
+        "chapter": "Physical Geography",
+        "type": "PDF",
+        "pdfUrl": "",
+        "fileSize": "4.1 MB",
+        "uploadDate": "2025-02-01",
+        "tags": "geography, physical geography, india, upsc, mpsc",
+        "difficulty": "Easy"
+    },
+    {
+        "id": 4,
+        "title": "Indian Polity - Constitution and Governance",
+        "description": "Comprehensive guide to Indian Constitution, its features, amendments, and governance structure",
+        "exam": "UPSC",
+        "subject": "Polity",
+        "chapter": "Constitution",
+        "type": "PDF",
+        "pdfUrl": "",
+        "fileSize": "4.5 MB",
+        "uploadDate": "2025-02-10",
+        "tags": "polity, constitution, governance, upsc, mpsc, bpsc",
+        "difficulty": "Medium"
+    },
+    {
+        "id": 5,
+        "title": "Indian Economy - Economic Survey Summary",
+        "description": "Key highlights and analysis of the latest Economic Survey relevant for UPSC Mains and Prelims",
+        "exam": "UPSC",
+        "subject": "Economy",
+        "chapter": "Economic Survey",
+        "type": "PDF",
+        "pdfUrl": "",
+        "fileSize": "2.9 MB",
+        "uploadDate": "2025-02-20",
+        "tags": "economy, economic survey, upsc, mains",
+        "difficulty": "Hard"
+    }
+]

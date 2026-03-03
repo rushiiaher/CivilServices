@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "title": "UPSC Prelims Full Length Mock Test 1",
+        "description": "Complete simulation of UPSC Prelims GS Paper I with 100 questions covering all subjects",
+        "category": "Full-Length",
+        "exam": "UPSC",
+        "totalQuestions": 100,
+        "duration": 120,
+        "difficulty": "Medium",
+        "scheduledDate": "",
+        "isActive": true,
+        "pdfUrl": ""
+    },
+    {
+        "id": 2,
+        "title": "Indian Polity Subject Test",
+        "description": "50 questions covering Constitution, Governance, and Political Institutions",
+        "category": "Subject-wise",
+        "exam": "UPSC",
+        "totalQuestions": 50,
+        "duration": 60,
+        "difficulty": "Medium",
+        "scheduledDate": "",
+        "isActive": true,
+        "pdfUrl": ""
+    },
+    {
+        "id": 3,
+        "title": "Daily Current Affairs Test",
+        "description": "15 questions based on recent current affairs events",
+        "category": "Current Affairs",
+        "exam": "UPSC",
+        "totalQuestions": 15,
+        "duration": 20,
+        "difficulty": "Easy",
+        "scheduledDate": "2025-09-25",
+        "isActive": true,
+        "pdfUrl": ""
+    },
+    {
+        "id": 4,
+        "title": "CSAT Paper II Practice Test",
+        "description": "Aptitude, reasoning, and comprehension questions for UPSC CSAT",
+        "category": "CSAT",
+        "exam": "UPSC",
+        "totalQuestions": 80,
+        "duration": 120,
+        "difficulty": "Medium",
+        "scheduledDate": "",
+        "isActive": true,
+        "pdfUrl": ""
+    },
+    {
+        "id": 5,
+        "title": "MPSC State Level Test",
+        "description": "Maharashtra-specific questions covering state history, geography, and governance",
+        "category": "Subject-wise",
+        "exam": "MPSC",
+        "totalQuestions": 50,
+        "duration": 60,
+        "difficulty": "Medium",
+        "scheduledDate": "",
+        "isActive": true,
+        "pdfUrl": ""
+    }
+]

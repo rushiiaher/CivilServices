@@ -1,0 +1,221 @@
+/* Toppers Strategy Page Styles */
+.topper-page-container {
+    padding: 0 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.topper-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    max-width: 1200px;
+    margin: 0 auto 4rem;
+}
+
+.feature-card-topper {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    min-height: 280px;
+}
+
+.feature-card-topper h3 {
+    color: #1e3a5f;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.feature-card-topper ul {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-card-topper li {
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #333;
+}
+
+.filter-section-topper {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 3rem;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto 3rem;
+}
+
+.filter-group label {
+    font-weight: 600;
+    color: #1e3a5f;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.filter-group input,
+.filter-group select {
+    padding: 0.6rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    min-width: 200px;
+    width: 100%;
+}
+
+.topper-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 360px);
+    gap: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.topper-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.topper-image-wrapper {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.rank-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: #ffb606;
+    color: #1e3a5f;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.topper-info {
+    padding: 2rem 1.5rem;
+    text-align: center;
+}
+
+.topper-info h3 {
+    font-size: 1.5rem;
+    color: #2c4a6d;
+    margin-bottom: 0.8rem;
+    font-weight: 700;
+}
+
+.topper-meta {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.topper-summary {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    min-height: 65px;
+}
+
+.read-strategy-btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #2c4a6d;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background 0.3s;
+    font-size: 0.95rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 1200px) {
+    .topper-grid {
+        grid-template-columns: repeat(2, 360px);
+    }
+}
+
+@media (max-width: 900px) {
+    .topper-features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .topper-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .topper-page-container {
+        padding: 0 1rem;
+    }
+
+    .topper-features-grid {
+        margin-bottom: 3rem;
+    }
+
+    .feature-card-topper {
+        padding: 1.5rem;
+        min-height: auto;
+    }
+
+    .filter-section-topper {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+
+    .filter-group {
+        width: 100%;
+    }
+
+    .filter-group input,
+    .filter-group select,
+    .filter-group button {
+        width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .topper-grid {
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    .topper-image-wrapper {
+        height: 250px;
+    }
+
+    .page-title {
+        font-size: 2rem !important;
+    }
+}

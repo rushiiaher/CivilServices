@@ -1,0 +1,34 @@
+import { NextResponse } from 'next/server';
+import { supabaseAdmin } from '../../../../../lib/supabase';
+
+const TABLE = 'pyq';
+const map = r => ({ ...r, solutionsAvailable: r.solutions_available, solutionPdfUrl: r.solution_pdf_url, pdfUrl: r.pdf_url });
+
+export async function GET(request, context) {
+    const params = await context.params;
+    const { data, error } = await supabaseAdmin.from(TABLE).select('*').eq('id', parseInt(params.id)).single();
+    if (error) return NextResponse.json({ error: error.message }, { status: 404 });
+    return NextResponse.json(map(data));
+}
+
+export async function PUT(request, context) {
+    try {
+        const params = await context.params;
+        const body = await request.json();
+        const { data, error } = await supabaseAdmin.from(TABLE).update({
+            title: body.title, subtitle: body.subtitle, exam: body.exam, year: body.year,
+            type: body.type, paper: body.paper, pdf_url: body.pdfUrl,
+            solutions_available: body.solutionsAvailable, solution_pdf_url: body.solutionPdfUrl,
+            updated_at: new Date().toISOString(),
+        }).eq('id', parseInt(params.id)).select().single();
+        if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+        return NextResponse.json(map(data));
+    } catch (e) { return NextResponse.json({ error: e.message }, { status: 500 }); }
+}
+
+export async function DELETE(request, context) {
+    const params = await context.params;
+    const { error } = await supabaseAdmin.from(TABLE).delete().eq('id', parseInt(params.id));
+    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({ success: true });
+}

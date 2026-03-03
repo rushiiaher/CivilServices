@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "UPSC Prelims 2023",
+        "subtitle": "General Studies Paper I",
+        "exam": "UPSC",
+        "year": "2023",
+        "type": "Prelims",
+        "paper": "GS Paper I",
+        "pdfUrl": "",
+        "solutionsAvailable": true,
+        "solutionPdfUrl": ""
+    },
+    {
+        "id": 2,
+        "title": "UPSC Mains 2022",
+        "subtitle": "General Studies Paper I",
+        "exam": "UPSC",
+        "year": "2022",
+        "type": "Mains",
+        "paper": "GS Paper I",
+        "pdfUrl": "",
+        "solutionsAvailable": true,
+        "solutionPdfUrl": ""
+    },
+    {
+        "id": 3,
+        "title": "MPSC Prelims 2023",
+        "subtitle": "General Studies Paper I",
+        "exam": "MPSC",
+        "year": "2023",
+        "type": "Prelims",
+        "paper": "GS Paper I",
+        "pdfUrl": "",
+        "solutionsAvailable": true,
+        "solutionPdfUrl": ""
+    },
+    {
+        "id": 4,
+        "title": "MPSC Mains 2022",
+        "subtitle": "General Studies Paper I",
+        "exam": "MPSC",
+        "year": "2022",
+        "type": "Mains",
+        "paper": "GS Paper I",
+        "pdfUrl": "",
+        "solutionsAvailable": true,
+        "solutionPdfUrl": ""
+    }
+]
